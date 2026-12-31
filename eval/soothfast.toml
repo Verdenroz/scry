@@ -152,7 +152,7 @@ expect = ["cargo-soothfast/src/sdk_build.rs:145"]
 
 [[case]]
 query = "prune_absorbed"
-expect = ["cargo-soothfast/src/gate_lock.rs:154"]
+expect = ["cargo-soothfast/src/gate_lock/file.rs:84"]
 
 [[case]]
 query = "dotenv template parser"
