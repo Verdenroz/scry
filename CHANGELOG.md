@@ -20,6 +20,7 @@
 
 ### 🐛 Fixes
 
+- Point the finance-query golden set at the files' new homes (#59)
 - plugin: Watch only git repos or .scry.toml dirs (#53)
 
 ### 🔧 Internal
